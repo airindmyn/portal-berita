@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Berita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <h1>🤎 Portal Berita</h1>
+</header>
+
+<main class="container">
+
+<h2>Berita Terbaru</h2>
+
+<!-- FILTER HORIZONTAL -->
+<div class="filter">
+    <button onclick="filterBerita('Semua')">Semua</button>
+    <button onclick="filterBerita('Makanan')">Makanan</button>
+    <button onclick="filterBerita('Fashion')">Fashion</button>
+    <button onclick="filterBerita('Traveling')">Traveling</button>
+    <button onclick="filterBerita('Musik')">Musik</button>
+    <button onclick="filterBerita('Konser')">Konser</button>
+</div>
+
+<div class="cards" id="newsContainer"></div>
+
+<!-- FORM -->
+<section class="form-section">
+    <h2>Kirim Berita</h2>
+    <form id="formBerita">
+        <input type="text" id="judul" placeholder="Judul Berita" required>
+        <input type="text" id="kategori" placeholder="Kategori" required>
+        <input type="text" id="gambar" placeholder="img/21.jpg" required>
+        <button type="submit">Tambah Berita</button>
+        <p id="error"></p>
+    </form>
+</section>
+
+<!-- LIST -->
+<section class="list-section">
+    <h2>Berita Tambahan</h2>
+    <ul id="newsList"></ul>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Portal Berita</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
